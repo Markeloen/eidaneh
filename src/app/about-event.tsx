@@ -42,9 +42,9 @@ export function AboutEvent() {
         ))}
         <div className="md:col-span-2">
           <AboutCard
-            title="Networking!"
-            subTitle="Community"
-            description="Connect with industry leaders, AI experts, and fellow enthusiasts to build valuable professional relationships."
+            title="Happy Noruz!"
+            subTitle="New year Celebration"
+            description="Join us in celebrating Noruz, the Persian New Year, during the conference. Experience the rich cultural traditions, festive activities, and special events that mark this joyous occasion."
           />
         </div>
       </div>

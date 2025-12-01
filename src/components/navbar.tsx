@@ -40,16 +40,7 @@ const NAV_MENU = [
   {
     name: "Page",
     icon: RectangleStackIcon,
-  },
-  {
-    name: "Account",
-    icon: UserCircleIcon,
-  },
-  {
-    name: "Docs",
-    icon: CommandLineIcon,
-    href: "https://www.material-tailwind.com/docs/react/installation",
-  },
+  }
 ];
 
 export function Navbar() {
@@ -110,7 +101,7 @@ export function Navbar() {
           <Button color={isScrolling ? "gray" : "white"} variant="text">
             Log in
           </Button>
-          <a href="https://www.material-tailwind.com/blocks" target="_blank">
+          <a href="https://www.google.com" target="_blank">
             <Button color={isScrolling ? "gray" : "white"}>blocks</Button>
           </a>
         </div>

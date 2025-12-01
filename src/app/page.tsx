@@ -16,7 +16,7 @@ export default function Portfolio() {
       <Hero />
       <SponsoredBy />
       <AboutEvent />
-      <OurStats />
+      {/* <OurStats /> */}
       <EventContent />
       <Faq />
       <Footer />

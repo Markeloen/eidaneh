@@ -29,12 +29,11 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center !justify-between">
           <Typography
             as="a"
-            href="https://www.material-tailwind.com"
             target="_blank"
             variant="h6"
             className="text-gray-900"
           >
-            Material Tailwind
+            Persian New Year Celebration
           </Typography>
           <ul className="flex justify-center my-4 md:my-0 w-max mx-auto items-center gap-4">
             {LINKS.map((link, index) => (
@@ -72,11 +71,11 @@ export function Footer() {
         >
           &copy; {CURRENT_YEAR} Made with{" "}
           <a href="https://www.material-tailwind.com" target="_blank">
-            Material Tailwind
+            Javascript
           </a>{" "}
           by{" "}
           <a href="https://www.creative-tim.com" target="_blank">
-            Creative Tim
+            Markeloen
           </a>
           .
         </Typography>
